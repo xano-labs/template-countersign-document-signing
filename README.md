@@ -1,3 +1,9 @@
+<!-- xano-template-links: written by xano-templates scripts/template-repo.sh -->
+[![Try in Xano Studio](https://app.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.xano.com/try?repo=xano-labs/template-countersign-document-signing&ref=embed)
+
+**Live page and video:** https://countersign.xano-template-test.com/
+<!-- /xano-template-links -->
+
 # Countersign
 
 Send documents for signature, sign them anywhere, and keep a copy anyone can check.
